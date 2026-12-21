@@ -1,0 +1,33 @@
+name: 认领文献汇报 (Journal Club)
+description: 认领一篇待读文献并登记汇报人及计划日期
+title: "[Journal Club] "
+labels: ["journal-club"]
+body:
+  - type: input
+    id: paper
+    attributes:
+      label: 文献标题
+      placeholder: 自动填充或粘贴文献标题
+    validations:
+      required: true
+  - type: input
+    id: doi
+    attributes:
+      label: DOI / Citation Key
+      placeholder: 例如 10.1038/s41586-024-xxxxx
+    validations:
+      required: false
+  - type: input
+    id: presenter
+    attributes:
+      label: 汇报人
+      placeholder: 你的姓名
+    validations:
+      required: true
+  - type: input
+    id: planned_date
+    attributes:
+      label: 计划汇报日期
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
